@@ -44,17 +44,7 @@ In Power Query, the sequential `No` column was excluded from the modeled data, l
 4. **Analyze with PivotTables and PivotCharts:** summarize department-level salaries, experience distribution, commitment, compensation alignment, and job performance.
 5. **Design the dashboard:** combine five headline KPI cards, four main charts, and three interactive slicers in a consistent Excel layout.
 
-### Power Query
 
-![Power Query transformation steps](images/power-query.png)
-
-### Power Pivot
-
-![Power Pivot analytical columns](images/power-pivot.png)
-
-### PivotTable analysis
-
-![PivotTables and visualizations](images/pivot-analysis.png)
 
 ## Dashboard KPIs
 
@@ -100,9 +90,6 @@ HR-Analytics-Excel-Dashboard/
 ├── .gitignore
 └── images/
     ├── dashboard.png
-    ├── power-query.png
-    ├── power-pivot.png
-    └── pivot-analysis.png
 ```
 
 ## How to Explore

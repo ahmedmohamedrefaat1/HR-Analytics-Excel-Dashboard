@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="360" viewBox="0 0 1060 360">
+  <rect width="1060" height="360" rx="16" fill="#0F2537"/>
+  <text x="30" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Workforce Segmentation — Verified Distributions (n = 689)</text>
+  <text x="30" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#A8C5DA">Accessible semantic color encoding across Compensation Alignment, Job Performance, and Commitment Level</text>
+  <rect x="30" y="82" width="320" height="250" rx="12" fill="#153A54" stroke="#255D82" stroke-width="1"/>
+<text x="48" y="110" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Compensation Alignment</text>
+<text x="48" y="136" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#DCEBF5">Aligned</text>
+<text x="332" y="136" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">515 (74.7%)</text>
+<rect x="48" y="143" width="284" height="12" rx="6" fill="#0F2537"/>
+<rect x="48" y="143" width="210.0" height="12" rx="6" fill="#1F9D8B"/>
+<text x="48" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#DCEBF5">Underpaid</text>
+<text x="332" y="182" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">122 (17.7%)</text>
+<rect x="48" y="189" width="284" height="12" rx="6" fill="#0F2537"/>
+<rect x="48" y="189" width="49.7" height="12" rx="6" fill="#E76F51"/>
+<text x="48" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#DCEBF5">Overpaid</text>
+<text x="332" y="228" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">52 (7.5%)</text>
+<rect x="48" y="235" width="284" height="12" rx="6" fill="#0F2537"/>
+<rect x="48" y="235" width="21.2" height="12" rx="6" fill="#F4A261"/>
+  <rect x="370" y="82" width="320" height="250" rx="12" fill="#153A54" stroke="#255D82" stroke-width="1"/>
+<text x="388" y="110" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Job Performance</text>
+<text x="388" y="136" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#DCEBF5">Excellent (4.5–5.0)</text>
+<text x="672" y="136" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">339 (49.2%)</text>
+<rect x="388" y="143" width="284" height="12" rx="6" fill="#0F2537"/>
+<rect x="388" y="143" width="210.0" height="12" rx="6" fill="#2DD4BF"/>
+<text x="388" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#DCEBF5">Good (3.0)</text>
+<text x="672" y="182" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">208 (30.2%)</text>
+<rect x="388" y="189" width="284" height="12" rx="6" fill="#0F2537"/>
+<rect x="388" y="189" width="128.8" height="12" rx="6" fill="#38BDF8"/>
+<text x="388" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#DCEBF5">Medium (2.0)</text>
+<text x="672" y="228" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">72 (10.4%)</text>
+<rect x="388" y="235" width="284" height="12" rx="6" fill="#0F2537"/>
+<rect x="388" y="235" width="44.6" height="12" rx="6" fill="#F4A261"/>
+<text x="388" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#DCEBF5">Poor (1.0)</text>
+<text x="672" y="274" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">70 (10.2%)</text>
+<rect x="388" y="281" width="284" height="12" rx="6" fill="#0F2537"/>
+<rect x="388" y="281" width="43.4" height="12" rx="6" fill="#E76F51"/>
+  <rect x="710" y="82" width="320" height="250" rx="12" fill="#153A54" stroke="#255D82" stroke-width="1"/>
+<text x="728" y="110" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Commitment Level (Total Leaves)</text>
+<text x="728" y="136" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#DCEBF5">Excellent (0–2)</text>
+<text x="1012" y="136" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">415 (60.2%)</text>
+<rect x="728" y="143" width="284" height="12" rx="6" fill="#0F2537"/>
+<rect x="728" y="143" width="210.0" height="12" rx="6" fill="#2DD4BF"/>
+<text x="728" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#DCEBF5">Good (3–5)</text>
+<text x="1012" y="182" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">147 (21.3%)</text>
+<rect x="728" y="189" width="284" height="12" rx="6" fill="#0F2537"/>
+<rect x="728" y="189" width="74.4" height="12" rx="6" fill="#38BDF8"/>
+<text x="728" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#DCEBF5">Low (6–8)</text>
+<text x="1012" y="228" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">104 (15.1%)</text>
+<rect x="728" y="235" width="284" height="12" rx="6" fill="#0F2537"/>
+<rect x="728" y="235" width="52.6" height="12" rx="6" fill="#F4A261"/>
+<text x="728" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#DCEBF5">Poor (9+)</text>
+<text x="1012" y="274" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">23 (3.3%)</text>
+<rect x="728" y="281" width="284" height="12" rx="6" fill="#0F2537"/>
+<rect x="728" y="281" width="11.6" height="12" rx="6" fill="#E76F51"/>
+</svg>

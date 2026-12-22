@@ -1,0 +1,20 @@
+# Microsoft Excel temporary & lock files
+~$*.xlsx
+~$*.xlsm
+~$*.xls
+*.tmp
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

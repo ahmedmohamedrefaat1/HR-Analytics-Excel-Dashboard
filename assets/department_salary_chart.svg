@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="648" viewBox="0 0 960 648">
+<rect width="100%" height="100%" rx="14" fill="#0F2537"/>
+<text x="30" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Average Monthly Salary by Department (All 20 Departments, Sorted)</text>
+<text x="30" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#A8C5DA">Verified from 689 employee records  •  Overall Workforce Average: 2,068.20  •  Currency unspecified in source data</text>
+<line x1="696.0" y1="74" x2="696.0" y2="616" stroke="#F4A261" stroke-width="1.8" stroke-dasharray="5,4"/>
+<text x="701.0" y="70" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#F4A261">Avg: 2,068</text>
+<text x="225" y="100" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">Human Resources</text>
+<rect x="238" y="88" width="565.9" height="16" rx="4" fill="#2DD4BF"/>
+<text x="811.9" y="100" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">2,555.9 (n=7)</text>
+<text x="225" y="126" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">Environmental Compliance</text>
+<rect x="238" y="114" width="555.4" height="16" rx="4" fill="#2DD4BF"/>
+<text x="801.4" y="126" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">2,508.2 (n=13)</text>
+<text x="225" y="152" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">Training</text>
+<rect x="238" y="140" width="523.0" height="16" rx="4" fill="#2DD4BF"/>
+<text x="769.0" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">2,361.8 (n=16)</text>
+<text x="225" y="178" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">Facilities/Engineering</text>
+<rect x="238" y="166" width="506.0" height="16" rx="4" fill="#2DD4BF"/>
+<text x="752.0" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">2,285.3 (n=58)</text>
+<text x="225" y="204" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">Major Mfg Projects</text>
+<rect x="238" y="192" width="496.5" height="16" rx="4" fill="#2DD4BF"/>
+<text x="742.5" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">2,242.4 (n=8)</text>
+<text x="225" y="230" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">IT</text>
+<rect x="238" y="218" width="468.2" height="16" rx="4" fill="#2DD4BF"/>
+<text x="714.2" y="230" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">2,114.5 (n=40)</text>
+<text x="225" y="256" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">Research/Development</text>
+<rect x="238" y="244" width="464.7" height="16" rx="4" fill="#2DD4BF"/>
+<text x="710.7" y="256" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">2,098.6 (n=5)</text>
+<text x="225" y="282" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">Quality Assurance</text>
+<rect x="238" y="270" width="461.4" height="16" rx="4" fill="#2DD4BF"/>
+<text x="707.4" y="282" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">2,083.9 (n=67)</text>
+<text x="225" y="308" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">Green Building</text>
+<rect x="238" y="296" width="461.2" height="16" rx="4" fill="#2DD4BF"/>
+<text x="707.2" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">2,082.9 (n=8)</text>
+<text x="225" y="334" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">Marketing</text>
+<rect x="238" y="322" width="456.4" height="16" rx="4" fill="#38BDF8"/>
+<text x="702.4" y="334" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">2,061.1 (n=48)</text>
+<text x="225" y="360" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">Quality Control</text>
+<rect x="238" y="348" width="454.8" height="16" rx="4" fill="#38BDF8"/>
+<text x="700.8" y="360" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">2,054.0 (n=89)</text>
+<text x="225" y="386" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">Professional Training Group</text>
+<rect x="238" y="374" width="451.8" height="16" rx="4" fill="#38BDF8"/>
+<text x="697.8" y="386" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">2,040.4 (n=14)</text>
+<text x="225" y="412" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">Creative</text>
+<rect x="238" y="400" width="445.4" height="16" rx="4" fill="#38BDF8"/>
+<text x="691.4" y="412" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">2,011.3 (n=19)</text>
+<text x="225" y="438" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">Manufacturing</text>
+<rect x="238" y="426" width="443.9" height="16" rx="4" fill="#38BDF8"/>
+<text x="689.9" y="438" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">2,004.6 (n=140)</text>
+<text x="225" y="464" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">Environmental Health/Safety</text>
+<rect x="238" y="452" width="443.0" height="16" rx="4" fill="#38BDF8"/>
+<text x="689.0" y="464" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">2,000.4 (n=9)</text>
+<text x="225" y="490" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">Product Development</text>
+<rect x="238" y="478" width="435.0" height="16" rx="4" fill="#38BDF8"/>
+<text x="681.0" y="490" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">1,964.7 (n=34)</text>
+<text x="225" y="516" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">Sales</text>
+<rect x="238" y="504" width="433.2" height="16" rx="4" fill="#38BDF8"/>
+<text x="679.2" y="516" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">1,956.5 (n=20)</text>
+<text x="225" y="542" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">Account Management</text>
+<rect x="238" y="530" width="428.9" height="16" rx="4" fill="#38BDF8"/>
+<text x="674.9" y="542" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">1,937.2 (n=84)</text>
+<text x="225" y="568" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">Manufacturing Admin</text>
+<rect x="238" y="556" width="425.4" height="16" rx="4" fill="#38BDF8"/>
+<text x="671.4" y="568" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">1,921.0 (n=5)</text>
+<text x="225" y="594" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">Research Center</text>
+<rect x="238" y="582" width="417.8" height="16" rx="4" fill="#38BDF8"/>
+<text x="663.8" y="594" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">1,887.0 (n=5)</text>
+</svg>

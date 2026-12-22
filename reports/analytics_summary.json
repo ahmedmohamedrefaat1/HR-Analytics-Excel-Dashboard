@@ -1,0 +1,201 @@
+{
+  "generated_at": "2026-12-22T22:13:08Z",
+  "record_count": 689,
+  "kpis": {
+    "total_employees": 689,
+    "avg_monthly_salary": 2068.2,
+    "median_monthly_salary": 2077,
+    "min_monthly_salary": 703,
+    "max_monthly_salary": 3450,
+    "avg_job_rate": 3.5864,
+    "total_overtime_hours": 9441,
+    "avg_overtime_per_employee": 13.7025,
+    "high_performers_count": 339,
+    "high_performers_pct": 49.2,
+    "underpaid_employees": 122
+  },
+  "distributions": {
+    "gender": {
+      "Male": 449,
+      "Female": 240
+    },
+    "country": {
+      "Egypt": 379,
+      "United Arab Emirates": 156,
+      "Saudi Arabia": 90,
+      "Syria": 53,
+      "Lebanon": 11
+    },
+    "center": {
+      "Main": 251,
+      "North": 207,
+      "West": 119,
+      "South": 65,
+      "East": 47
+    },
+    "experience_level": {
+      "Junior": 153,
+      "Mid-level": 403,
+      "Senior": 133
+    },
+    "job_performance": {
+      "Excellent": 339,
+      "Good": 208,
+      "Medium": 72,
+      "Poor": 70
+    },
+    "commitment_level": {
+      "Excellent": 415,
+      "Good": 147,
+      "Low": 104,
+      "Poor": 23
+    },
+    "compensation_alignment": {
+      "Aligned": 515,
+      "Underpaid": 122,
+      "Overpaid": 52
+    }
+  },
+  "departments": [
+    {
+      "department": "Human Resources",
+      "headcount": 7,
+      "avg_monthly_salary": 2555.86,
+      "min_salary": 1881,
+      "max_salary": 3093
+    },
+    {
+      "department": "Environmental Compliance",
+      "headcount": 13,
+      "avg_monthly_salary": 2508.15,
+      "min_salary": 1161,
+      "max_salary": 3354
+    },
+    {
+      "department": "Training",
+      "headcount": 16,
+      "avg_monthly_salary": 2361.75,
+      "min_salary": 812,
+      "max_salary": 3334
+    },
+    {
+      "department": "Facilities/Engineering",
+      "headcount": 58,
+      "avg_monthly_salary": 2285.28,
+      "min_salary": 822,
+      "max_salary": 3404
+    },
+    {
+      "department": "Major Mfg Projects",
+      "headcount": 8,
+      "avg_monthly_salary": 2242.38,
+      "min_salary": 997,
+      "max_salary": 3446
+    },
+    {
+      "department": "IT",
+      "headcount": 40,
+      "avg_monthly_salary": 2114.53,
+      "min_salary": 711,
+      "max_salary": 3258
+    },
+    {
+      "department": "Research/Development",
+      "headcount": 5,
+      "avg_monthly_salary": 2098.6,
+      "min_salary": 833,
+      "max_salary": 3130
+    },
+    {
+      "department": "Quality Assurance",
+      "headcount": 67,
+      "avg_monthly_salary": 2083.93,
+      "min_salary": 840,
+      "max_salary": 3420
+    },
+    {
+      "department": "Green Building",
+      "headcount": 8,
+      "avg_monthly_salary": 2082.88,
+      "min_salary": 969,
+      "max_salary": 3275
+    },
+    {
+      "department": "Marketing",
+      "headcount": 48,
+      "avg_monthly_salary": 2061.12,
+      "min_salary": 707,
+      "max_salary": 3410
+    },
+    {
+      "department": "Quality Control",
+      "headcount": 89,
+      "avg_monthly_salary": 2053.96,
+      "min_salary": 723,
+      "max_salary": 3443
+    },
+    {
+      "department": "Professional Training Group",
+      "headcount": 14,
+      "avg_monthly_salary": 2040.43,
+      "min_salary": 830,
+      "max_salary": 3282
+    },
+    {
+      "department": "Creative",
+      "headcount": 19,
+      "avg_monthly_salary": 2011.32,
+      "min_salary": 943,
+      "max_salary": 3388
+    },
+    {
+      "department": "Manufacturing",
+      "headcount": 140,
+      "avg_monthly_salary": 2004.64,
+      "min_salary": 719,
+      "max_salary": 3411
+    },
+    {
+      "department": "Environmental Health/Safety",
+      "headcount": 9,
+      "avg_monthly_salary": 2000.44,
+      "min_salary": 1430,
+      "max_salary": 3120
+    },
+    {
+      "department": "Product Development",
+      "headcount": 34,
+      "avg_monthly_salary": 1964.71,
+      "min_salary": 744,
+      "max_salary": 3337
+    },
+    {
+      "department": "Sales",
+      "headcount": 20,
+      "avg_monthly_salary": 1956.45,
+      "min_salary": 808,
+      "max_salary": 3311
+    },
+    {
+      "department": "Account Management",
+      "headcount": 84,
+      "avg_monthly_salary": 1937.17,
+      "min_salary": 703,
+      "max_salary": 3450
+    },
+    {
+      "department": "Manufacturing Admin",
+      "headcount": 5,
+      "avg_monthly_salary": 1921.0,
+      "min_salary": 1290,
+      "max_salary": 2361
+    },
+    {
+      "department": "Research Center",
+      "headcount": 5,
+      "avg_monthly_salary": 1887.0,
+      "min_salary": 1096,
+      "max_salary": 3068
+    }
+  ]
+}
